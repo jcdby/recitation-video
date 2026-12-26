@@ -199,3 +199,7 @@ recitation-video/
   vendor/               the model code and weights, about 20 MB (fetched, so left out of git)
   out/                  what the tool writes (left out of git too)
 ```
+
+## Star History
+
+[![Stars over time](https://api.star-history.com/svg?repos=jcdby/recitation-video&type=Date)](https://star-history.com/#jcdby/recitation-video&Date)
