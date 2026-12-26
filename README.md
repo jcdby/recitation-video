@@ -198,7 +198,19 @@ recitation-video/
   .venv/                the Python environment, made as in "Quick start" (left out of git)
   vendor/               the model code and weights, about 20 MB (fetched, so left out of git)
   out/                  what the tool writes (left out of git too)
+  assets/               the pictures in this file (the WeChat pay code)
 ```
+
+## 支持这个项目 · Support
+
+如果这个工具帮到了你，点一个 Star ⭐ 就是最简单的支持；如果它为你省下了时间，也欢迎请作者喝杯咖啡 ☕。你的打赏是我继续维护它的动力。
+
+If this tool saved you some time, a star is the simplest thanks, and a small tip keeps it going.
+
+<p align="center">
+  <a href="recitation-video/assets/wechat-pay.jpg"><img src="recitation-video/assets/wechat-pay.jpg" width="300" alt="微信赞赏码：请我喝咖啡"></a><br>
+  <sub>微信赞赏码 · WeChat&nbsp;Pay</sub>
+</p>
 
 ## Star History
 
