@@ -1,0 +1,10 @@
+# What the tool was tried with, on Python 3.12 / macOS:
+#   av 12.3.0 and 19.1.0, numpy 1.26.x, pillow 10.2.0 and 13.0.0, scipy 1.12.0 and 1.17.1,
+#   torch 2.5.1 and 2.16.0, torchvision 0.20.1 and 0.29.2.
+av>=12
+numpy>=1.24,<2
+pillow>=10
+scipy>=1.10
+torch>=2.0
+torchvision>=0.15
+certifi        # get_model.py checks the download against these certificates

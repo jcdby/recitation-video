@@ -1,0 +1,42 @@
+{
+ "video": "Screen Recording 2026-12-26 at 16.09.51.mov",
+ "width": 566,
+ "height": 284,
+ "fps": 28.643891,
+ "start": 0,
+ "frames": 320,
+ "seconds": 11.172,
+ "crop": {
+  "x": 74,
+  "y": 0,
+  "w": 492,
+  "h": 284
+ },
+ "people": [
+  {
+   "person": 1,
+   "part": 1,
+   "first": 0,
+   "last": 319,
+   "frames": 320,
+   "meanArea": 56052
+  }
+ ],
+ "stabilized": false,
+ "largestMove": [
+  0,
+  0
+ ],
+ "meanArea": 55071,
+ "check": [],
+ "settings": {
+  "ratio": 1.0,
+  "smooth": 0,
+  "only": [],
+  "exclude": [],
+  "stabilize": null,
+  "stabilizeXy": false,
+  "device": "mps"
+ },
+ "secondsPerFrame": 0.06
+}
